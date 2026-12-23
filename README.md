@@ -122,7 +122,7 @@ This project is not affiliated with Tata 1mg.
 
 - **Email:** tirthp0903@gmail.com
 - **GitHub:** [Tirth Patel](https://github.com/tirthp0903)
-- **LinkedIn:** [Your LinkedIn Profile]([https://www.linkedin.com/in/your-username/](https://www.linkedin.com/in/patel-tirth-7349283a7?utm_source=share_via&utm_content=profile&utm_medium=member_android))
+- **LinkedIn:** [Patel Tirth](https://www.linkedin.com/in/patel-tirth-7349283a7?utm_source=share_via&utm_content=profile&utm_medium=member_android)
 
 Aspiring Data Analyst | SQL Enthusiast
 
